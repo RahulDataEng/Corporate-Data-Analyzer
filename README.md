@@ -9,7 +9,7 @@
 The application provides an integrated interface where users can import Excel or CSV datasets, explore tabular records, generate customized summary reports, and create professional charts without manually writing complex analysis queries or code.
 
 It streamlines the data analysis workflow by bringing data loading, report generation, and visualization capabilities together in a single desktop application.
-
+![Main Interface](main_Interface.png)
 ## ✨ Key Features
 
 ### 1. 📂 File Import & Data Preview
