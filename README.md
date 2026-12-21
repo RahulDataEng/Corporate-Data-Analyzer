@@ -1,8 +1,8 @@
-# 📊 Corporate Data Analyzer
+# Corporate Data Analyzer
 
 ### A Python-Based Desktop Application for Automated Data Analysis, Report Generation & Visualization
 
-## 📌 Project Overview
+## Project Overview
 
 **Corporate Data Analyzer** is a Python-based desktop application designed to simplify corporate data exploration, automated reporting, and data visualization.
 
@@ -10,15 +10,15 @@ The application provides an integrated interface where users can import Excel or
 
 It streamlines the data analysis workflow by bringing data loading, report generation, and visualization capabilities together in a single desktop application.
 ![Main Interface](main_Interface.png)
-## ✨ Key Features
+## Key Features
 
-### 1. 📂 File Import & Data Preview
+### 1. File Import & Data Preview
 - **Excel & CSV Support:** Import `.xlsx` and `.csv` datasets directly into the application.
 - **Seamless Data Loading:** Load datasets using an integrated file browser.
 - **Data Preview:** View and verify imported tabular records within the application.
 - **Data Readiness:** Explore your dataset before performing analysis.
 
-### 2. 📑 Automated Report Builder
+### 2. Automated Report Builder
 - **Flexible Grouping:** Group datasets using any available text-based column.
 - **Multiple Aggregation Functions:** Calculate:
   - Sum
@@ -30,7 +30,7 @@ It streamlines the data analysis workflow by bringing data loading, report gener
 - **Live Report Preview:** Preview customized summary tables directly inside the application.
 - **Report Export:** Export generated summary reports for further analysis and documentation.
 
-### 3. 📈 Interactive Chart Builder
+### 3. Interactive Chart Builder
 - **Multiple Chart Types:** Generate different visualizations, including:
   - Pie Chart
   - Bar Chart
@@ -39,7 +39,7 @@ It streamlines the data analysis workflow by bringing data loading, report gener
 - **PNG Export:** Save charts as high-resolution PNG images.
 - **Presentation Ready:** Use exported charts in reports, presentations, and business documentation.
 
-## 🔄 Application Workflow
+## Application Workflow
 
 1. **Load Dataset:** Launch the application and import an Excel or CSV file.
 2. **Explore Data:** Preview the imported records within the interface.
@@ -49,7 +49,7 @@ It streamlines the data analysis workflow by bringing data loading, report gener
 6. **Create Visualization:** Navigate to the Chart Builder and select your preferred chart type.
 7. **Export Chart:** Preview and save your visualization as a PNG image.
 
-## 🛠️ Technical Architecture
+## Technical Architecture
 
 The application follows an **Object-Oriented Programming (OOP)** approach to maintain modularity, readability, and organized code structure.
 
@@ -68,7 +68,7 @@ The application follows an **Object-Oriented Programming (OOP)** approach to mai
 - **Visualization:** Matplotlib generates charts from analyzed datasets.
 - **User-Friendly Interface:** Desktop interface simplifies the complete analysis workflow.
 
-## ⚙️ Prerequisites & Installation
+## Prerequisites & Installation
 
 ### Requirements
 - Python 3.8 or higher
@@ -99,7 +99,7 @@ pip install pandas matplotlib openpyxl
 python "Data Analysis Project.py"
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Corporate-Data-Analyzer/
@@ -111,7 +111,7 @@ Corporate-Data-Analyzer/
 └── Dataset/                   # Sample datasets (optional)
 ```
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### Loading Your Dataset
 
@@ -137,7 +137,7 @@ Corporate-Data-Analyzer/
 4. Preview the visualization within the application.
 5. Export your chart as a PNG image.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Simplify corporate data analysis through desktop automation.
 - Reduce manual effort in generating summary reports.
@@ -145,7 +145,7 @@ Corporate-Data-Analyzer/
 - Convert raw datasets into meaningful business insights.
 - Support better data interpretation through graphical visualizations.
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Additional chart types and visualization options.
 - Advanced filtering and sorting functionality.
@@ -164,6 +164,6 @@ Passionate about data analytics, Python automation, and transforming raw data in
 
 ---
 
-⭐ **If you find this project useful, consider giving the repository a star!**
+**If you find this project useful, consider giving the repository a star!**
 
-💡 Suggestions, feedback, and contributions are always welcome.
+ Suggestions, feedback, and contributions are always welcome.
